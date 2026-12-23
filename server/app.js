@@ -15,7 +15,7 @@ app.use(cors());
 app.use(express.json());
 
 // Import Routes
-const studentRoutes = require('./Routers/student.routes.js');
+const studentRoutes = require('./Routers/Student.routes.js');
 const staffRoutes = require('./Routers/Staff.routes.js');
 const parentRoutes = require('./Routers/Parents.routes.js');
 const departmentRoutes = require('./Routers/Department.routes.js');
