@@ -40,17 +40,19 @@ app.get('/', (req, res) => {
     res.send('College Management API is running');
 });
 
+
 // MongoDB Connection
-const PORT = 5000;
+const PORT = process.env.PORT || 5000;
 
 mongoose.connect(process.env.MONGO_URI)
     .then(() => {
-        console.log('MongoDB connected successfully');
+        console.log("MongoDB Connected Successfully");
 
-        app.listen(PORT, () => {
+        app.listen(PORT, '0.0.0.0', () => {
             console.log(`Server running on port ${PORT}`);
         });
     })
     .catch((err) => {
-        console.log('MongoDB connection error:', err.message);
+        console.error("MongoDB Connection Error:", err);
+        process.exit(1);
     });
