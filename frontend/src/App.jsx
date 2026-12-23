@@ -567,7 +567,7 @@ const handleRegister = async (e) => {
         </form>
 
       </div>
-
+// Updated for Netlify deployment
     </div>
   );
 }
